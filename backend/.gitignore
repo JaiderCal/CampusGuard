@@ -1,0 +1,25 @@
+# Entornos virtuales
+venv/
+env/
+.venv/
+
+# Variables de entorno (¡Crítico por seguridad!)
+.env
+.env.local
+.env.development
+.env.production
+
+# Archivos compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Caches e IDEs
+.pytest_cache/
+.coverage
+htmlcov/
+.VSCode/
+.idea/
+*.swp
+*.DS_Store
